@@ -1,0 +1,16 @@
+# Frontend Requirements - Desktop Application
+# GUI Framework
+PyQt6==6.8.0
+PyQt6-Qt6==6.8.1
+pyqtgraph==0.13.7  # For plotting/charting
+
+# API Communication
+requests==2.32.3
+websocket-client==1.8.0
+
+# Image Processing
+pillow==11.0.0
+numpy==1.26.4
+
+# Utilities
+python-dotenv==1.0.1

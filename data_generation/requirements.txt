@@ -1,0 +1,23 @@
+# Data Generation & Training Requirements - ThinkPad
+# Blender Integration
+blenderproc==2.7.1
+bpy==4.0.0  # Blender Python API
+
+# Deep Learning
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.0  # For YOLO training
+
+# Data Processing
+numpy==1.26.4
+pillow==11.0.0
+opencv-python==4.10.0.84
+albumentations==1.4.22  # Image augmentation
+
+# Dataset Management
+roboflow==1.1.46
+
+# Utilities
+tqdm==4.67.1
+pyyaml==6.0.2
+matplotlib==3.9.3

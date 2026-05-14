@@ -1,0 +1,20 @@
+[Unit]
+Description=Vision System backend
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/Praca_inzynierska
+Environment="PATH=/home/pi/Praca_inzynierska_GBanasik_308892/backend/venv/bin"
+ExecStart=/home/pi/Praca_inzynierska_GBanasik_308892/backend/venv/bin/python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000
+Restart=on-failure
+RestartSec=10
+
+# Logging
+StandardOutput=append:/var/log/vision-system/output.log
+StandardError=append:/var/log/vision-system/error.log
+
+[Install]
+WantedBy=multi-user.target
